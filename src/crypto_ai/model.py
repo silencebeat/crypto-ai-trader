@@ -4,7 +4,7 @@ import os
 from sklearn.ensemble import RandomForestClassifier
 import pandas as pd
 
-DEFAULT_MODEL_PATH = os.environ.get("CRYPTO_MODEL_PATH", "models/crypto_rf.joblib")
+DEFAULT_MODEL_PATH = os.environ.get("CRYPTO_MODEL_PATH", "models/crypto_rf_balanced.joblib")
 
 class TraderModel:
     def __init__(self, clf=None):
